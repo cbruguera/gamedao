@@ -29,4 +29,9 @@ Thumbs.db
 # IDE
 .idea/
 .vscode/
+.obsidian/
 *.swp
+
+# Claude Code
+.claude/
+CLAUDE.md
